@@ -602,6 +602,103 @@ html{scroll-padding-top:var(--nav-height)}
  #categorias .cat-card:hover img{transform:none}
 }
 </style>
+
+<style id="mykael-mobile-refinement-ouder">
+html,body{max-width:100%;overflow-x:clip}
+*,*::before,*::after{box-sizing:border-box}
+img,video,svg{max-width:100%}
+button,a,input,select,summary{touch-action:manipulation}
+:where(a,button,input,select,summary):focus-visible{outline:2px solid #ef3744;outline-offset:3px}
+.cinema-stage{height:auto!important;min-height:0!important}
+.cinema-pin{position:relative!important;top:auto!important;min-height:min(740px,calc(100svh - var(--cin-head)));height:auto!important;overflow:hidden}
+.cinema-scenes .cinema-frame{opacity:0!important;transform:none!important}
+.cinema-scenes .cinema-frame:first-child{opacity:1!important}
+#cinemaVideo,.cinema-progress,.cinema-end,.wire-controls{display:none!important}
+.cinema-copy{opacity:1!important;visibility:visible!important;pointer-events:auto!important;transform:translateY(-50%)!important}
+.cinema-copy[data-chapter="0"]{opacity:1!important;visibility:visible!important}
+.cinema-bottom #cinemaPct{display:none}
+@media(max-width:900px){
+ :root{--cin-head:68px}
+ .container{width:100%;max-width:100%;padding-inline:clamp(16px,4.5vw,24px)}
+ .header .head-in{grid-template-columns:minmax(52px,1fr) auto minmax(52px,1fr);gap:6px;padding-inline:16px;height:68px}
+ .header .brand{grid-column:2;max-width:148px;min-width:0;width:clamp(105px,29vw,148px)}
+ .head-tools{min-width:0}
+ .site-menu-toggle{min-width:44px;min-height:44px}
+ .site-whatsapp{grid-column:3;min-width:44px;min-height:44px;justify-self:end}
+ .site-whatsapp .contact-label{display:none!important}
+ .site-whatsapp .contact-icon{display:grid;place-items:center}
+ .site-menu-panel{max-width:100vw;overflow-y:auto;overscroll-behavior:contain}
+ .cinema-pin{min-height:clamp(570px,calc(100svh - 68px),830px);display:flex;align-items:center}
+ .cinema-scenes .cinema-frame:first-child{object-fit:cover;object-position:58% center}
+ .cinema-copy,.cinema-copy[data-chapter="0"]{position:relative!important;inset:auto!important;top:auto!important;left:auto!important;margin:0 auto!important;width:100%!important;max-width:630px!important;padding:64px 20px 95px;transform:none!important;text-align:center}
+ .cinema-copy[data-chapter="0"] h1{font-size:clamp(40px,9vw,76px);line-height:1.02;letter-spacing:-.045em;overflow-wrap:break-word;hyphens:auto;margin:20px auto}
+ .cinema-copy[data-chapter="0"] p{font-size:clamp(14px,3.6vw,17px);line-height:1.58;max-width:440px;margin:0 auto 24px}
+ .cinema-copy .hero-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+ .cinema-copy .hero-actions .btn{min-height:48px}
+ .hero-floats{display:none!important}
+ .cinema-bottom{bottom:18px;left:18px;right:18px;justify-content:center}
+ .cinema-bottom .scroll-hint,.cinema-bottom #cinemaChapter{display:none!important}
+ .journey-grid,.about-mykael .container,.foot-grid,.stock-layout,.stock-main,.vehicle-card,.vehicle-body{min-width:0}
+ .stock-head,.results-bar,.result-actions{flex-wrap:wrap}
+ .results-bar{gap:12px}
+ .results-bar p{flex:1 1 100%}
+ .result-actions{width:100%;justify-content:space-between}
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .cards.list-mode .vehicle-card{grid-template-columns:1fr}
+ .cards.list-mode .vehicle-photo{min-height:0;aspect-ratio:1.34}
+ .dialog{max-width:100%;max-height:calc(100dvh - 20px)}
+ .dialog-details{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .dialog-top{flex-wrap:wrap}
+ .dialog-price{text-align:left}
+ .site-menu-panel a{min-height:44px}
+}
+@media(max-width:640px){
+ .announce{font-size:8px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;padding-inline:8px}
+ .header .head-in{padding-inline:12px}
+ .header .brand{width:clamp(100px,28vw,140px)}
+ .site-theme-toggle,.site-menu-toggle .menu-label-closed,.site-menu-toggle .menu-label-open{display:none!important}
+ .cinema-pin{min-height:clamp(570px,calc(100svh - 68px),760px)}
+ .cinema-copy,.cinema-copy[data-chapter="0"]{padding:62px 17px 82px}
+ .cinema-copy[data-chapter="0"] h1{font-size:clamp(36px,10.4vw,59px);line-height:1.04;max-width:100%;margin-block:18px}
+ .cinema-copy[data-chapter="0"] .cinema-kicker{font-size:10px;line-height:1.4;padding:8px 10px;letter-spacing:.06em;max-width:100%}
+ .cinema-copy[data-chapter="0"] p{font-size:14px;line-height:1.55;max-width:340px}
+ .cinema-copy[data-chapter="0"] .hero-actions{width:100%;max-width:360px;flex-direction:column}
+ .cinema-copy[data-chapter="0"] .hero-actions .btn{width:100%;flex:auto;font-size:13px;min-height:48px;justify-content:center}
+ .cinema-shade{background:linear-gradient(180deg,rgba(6,7,9,.76),rgba(6,7,9,.74) 58%,rgba(6,7,9,.9))!important}
+ .cards,.cards.list-mode{grid-template-columns:1fr!important;gap:16px}
+ .vehicle-card,.cards.list-mode .vehicle-card{display:block;width:100%}
+ .vehicle-photo,.cards.list-mode .vehicle-photo{aspect-ratio:1.45;min-height:0}
+ .vehicle-title{font-size:20px;min-height:0}
+ .vehicle-body{padding:16px}
+ .vehicle-body .btn,.wa-clean{min-height:48px}
+ .cats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ #categorias .cats{grid-template-columns:repeat(4,minmax(170px,48vw));overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory}
+ .cat-card{min-width:0}
+ .catalog-search .searchbox{grid-template-columns:1fr!important}
+ .catalog-search .searchbox .field,.catalog-search .searchbox button[type="submit"]{grid-column:1/-1!important}
+ .stock-head{gap:15px}
+ .sort-shell{min-width:0;max-width:52vw}
+ .sort-select{max-width:100%;text-overflow:ellipsis}
+ .view-actions{display:none}
+ .dialog-in{padding:20px 16px 24px}
+ .dialog-photo{height:clamp(170px,34svh,280px)}
+ .dialog-details{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .detail-stat{min-width:0;padding:10px}
+ .dialog-actions{display:grid;grid-template-columns:1fr}
+ .dialog-actions button,.dialog-actions a{width:100%;min-width:0}
+ .delivery-card{width:78vw;flex-basis:78vw}
+ .footer .container{min-width:0}
+}
+@media(max-width:370px){
+ .header .brand{width:100px}
+ .cinema-copy[data-chapter="0"] h1{font-size:36px}
+ .cinema-copy[data-chapter="0"] p{font-size:13px}
+ .result-actions{gap:5px}
+ .sort-shell{max-width:50vw}
+ .filter-mobile{padding-inline:8px}
+}
+@media(prefers-reduced-motion:reduce){.delivery-track{animation:none!important}.cinema-scenes .cinema-frame{transition:none!important}}
+</style>
 </head>
 <body>
 <div class="site-intro" id="siteIntro" aria-hidden="true" hidden>
@@ -680,7 +777,7 @@ html{scroll-padding-top:var(--nav-height)}
 </div></header>
 <div id="siteMenuShade" class="site-menu-shade" aria-hidden="true" hidden></div>
 <main>
-<section aria-label="Experiência cinematográfica" class="cinema-stage" id="inicio"><div class="cinema-pin"><div aria-hidden="true" class="cinema-scenes"><img alt="" class="cinema-frame" src="media/cb9f7c3c28b8.jpg" style="opacity:1"/><img alt="" class="cinema-frame" src="media/313cf76e93f4.jpg" style="opacity:0"/><img alt="" class="cinema-frame" src="media/f2c5240c1c8e.jpg" style="opacity:0"/></div><video aria-hidden="true" id="cinemaVideo" muted="" playsinline="" preload="auto"></video><div class="cinema-shade"></div><div class="cinema-end"></div><div class="cinema-progress"><i id="cinemaProgress"></i></div><div class="cinema-copy" data-chapter="0" id="cinemaCopy"><span class="cinema-kicker" id="cinemaEyebrow">sua mudança de vida começa aqui</span><h1 id="cinemaHeadline"><span class="hero-line">Caminhões, carros, motos e implementos.</span><br><em>Qual você procura?</em></h1><p id="cinemaDescription">Confira os modelos, compare as fichas e fale direto com Mykael para consultar valores e disponibilidade.</p><div class="hero-actions"><a class="btn btn-red cinema-cta" href="#estoque"><span>Explorar catálogo</span><span aria-hidden="true" class="cinema-cta-icon"><svg class="icon arrow-vector" aria-hidden="true"><use href="#i-arrow"></use></svg></span></a><a class="btn cinema-secondary" href="https://wa.me/5586998021733?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Mykael%20Ve%C3%ADculos%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." rel="noopener" target="_blank"><span>Falar com Mykael</span><svg class="icon arrow-vector" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div><div aria-label="Explore por categoria" class="hero-floats"><button class="hero-chip chip-carros" data-hero-category="carros" type="button"><span aria-hidden="true"></span><svg class="chip-icon" aria-hidden="true"><use href="#i-car"></use></svg>Carros</button><button class="hero-chip chip-caminhoes" data-hero-category="caminhoes" type="button"><span aria-hidden="true"></span><svg class="chip-icon" aria-hidden="true"><use href="#i-truck"></use></svg>Caminhões</button><button class="hero-chip chip-motos" data-hero-category="motos" type="button"><span aria-hidden="true"></span><svg class="chip-icon" aria-hidden="true"><use href="#i-moto"></use></svg>Motos</button><button class="hero-chip chip-implementos" data-hero-category="implementos" type="button"><span aria-hidden="true"></span><svg class="chip-icon" aria-hidden="true"><use href="#i-trailer"></use></svg>Implementos</button></div></div><div class="cinema-bottom"><span id="cinemaChapter">01 / 04 — A CHEGADA</span><span class="scroll-hint"><span>Role para entrar</span><b><svg class="icon arrow-vector" aria-hidden="true"><use href="#i-down"></use></svg></b></span><span id="cinemaPct">00%</span></div></div></section>
+<section aria-label="Experiência cinematográfica" class="cinema-stage" id="inicio"><div class="cinema-pin"><div aria-hidden="true" class="cinema-scenes"><img alt="" class="cinema-frame" src="media/cb9f7c3c28b8.jpg" style="opacity:1"/><img alt="" class="cinema-frame" src="media/313cf76e93f4.jpg" style="opacity:0"/><img alt="" class="cinema-frame" src="media/f2c5240c1c8e.jpg" style="opacity:0"/></div><video aria-hidden="true" id="cinemaVideo" muted="" playsinline="" preload="none"></video><div class="cinema-shade"></div><div class="cinema-end"></div><div class="cinema-progress"><i id="cinemaProgress"></i></div><div class="cinema-copy" data-chapter="0" id="cinemaCopy"><span class="cinema-kicker" id="cinemaEyebrow">sua mudança de vida começa aqui</span><h1 id="cinemaHeadline"><span class="hero-line">Caminhões, carros, motos e implementos.</span><br><em>Qual você procura?</em></h1><p id="cinemaDescription">Confira os modelos, compare as fichas e fale direto com Mykael para consultar valores e disponibilidade.</p><div class="hero-actions"><a class="btn btn-red cinema-cta" href="#estoque"><span>Explorar catálogo</span><span aria-hidden="true" class="cinema-cta-icon"><svg class="icon arrow-vector" aria-hidden="true"><use href="#i-arrow"></use></svg></span></a><a class="btn cinema-secondary" href="https://wa.me/5586998021733?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Mykael%20Ve%C3%ADculos%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." rel="noopener" target="_blank"><span>Falar com Mykael</span><svg class="icon arrow-vector" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div><div aria-label="Explore por categoria" class="hero-floats"><button class="hero-chip chip-carros" data-hero-category="carros" type="button"><span aria-hidden="true"></span><svg class="chip-icon" aria-hidden="true"><use href="#i-car"></use></svg>Carros</button><button class="hero-chip chip-caminhoes" data-hero-category="caminhoes" type="button"><span aria-hidden="true"></span><svg class="chip-icon" aria-hidden="true"><use href="#i-truck"></use></svg>Caminhões</button><button class="hero-chip chip-motos" data-hero-category="motos" type="button"><span aria-hidden="true"></span><svg class="chip-icon" aria-hidden="true"><use href="#i-moto"></use></svg>Motos</button><button class="hero-chip chip-implementos" data-hero-category="implementos" type="button"><span aria-hidden="true"></span><svg class="chip-icon" aria-hidden="true"><use href="#i-trailer"></use></svg>Implementos</button></div></div><div class="cinema-bottom"><span id="cinemaChapter">01 / 04 — A CHEGADA</span><span class="scroll-hint"><span>Role para entrar</span><b><svg class="icon arrow-vector" aria-hidden="true"><use href="#i-down"></use></svg></b></span><span id="cinemaPct">00%</span></div></div></section>
 <section class="journey-fold" id="explore" aria-labelledby="journey-title">
  <div class="container journey-grid">
   <div>
@@ -840,9 +937,7 @@ $('filterOpen').addEventListener('click',()=>{$('sidebar').classList.add('mobile
 if(/^#veiculo-\d+$/.test(location.hash)){const id=Number(location.hash.replace('#veiculo-',''));if(vehicles.some(v=>v.id===id))openDetails(id)}
 </script>
 
-<script>
-(()=>{const stage=document.querySelector('.cinema-stage'),pin=document.querySelector('.cinema-pin'),v=document.getElementById('cinemaVideo'),frames=[...document.querySelectorAll('.cinema-frame')],copy=document.getElementById('cinemaCopy'),heading=document.getElementById('cinemaHeadline'),desc=document.getElementById('cinemaDescription'),eyebrow=document.getElementById('cinemaEyebrow'),chapter=document.getElementById('cinemaChapter'),status=document.getElementById('wireStatus'),file=document.getElementById('wireFile'),panel=document.getElementById('wirePanel'),open=document.getElementById('wireOpen'),reduced=matchMedia('(prefers-reduced-motion: reduce)');let url='',active=false,raf=0,idx=-1,desired=0;const embedded=document.getElementById('embeddedFilm');const boundaries=[0,.29,.64,.87,1];const clamp=(v,min=0,max=1)=>Math.max(min,Math.min(max,v));const sections=[['sua mudança de vida começa aqui','<span class="hero-line">Caminhões, carros, motos e implementos.</span><br><em>Qual você procura?</em>','Confira os modelos, compare as fichas e fale direto com Mykael para consultar valores e disponibilidade.','A chegada'],['','Entre.<br>Descubra.','','A experiência'],['','Pense grande.<br>Vá mais longe.','','Os detalhes'],['','O futuro está<br>na sua direção.','','O estoque']];function seek(){if(!active||reduced.matches||!Number.isFinite(v.duration)||v.seeking)return;const target=clamp(desired,0,Math.max(0,v.duration-.04));if(Math.abs(v.currentTime-target)>.035){try{v.currentTime=target}catch(e){}}}function draw(){raf=0;const r=stage.getBoundingClientRect(),h=stage.offsetHeight-pin.offsetHeight,top=parseFloat(getComputedStyle(pin).top)||0;const p=reduced.matches?0:clamp((top-r.top)/Math.max(1,h));const n=p<boundaries[1]?0:p<boundaries[2]?1:p<boundaries[3]?2:3;if(n!==idx){idx=n;copy.dataset.chapter=String(n);let a=sections[n];eyebrow.textContent=a[0];eyebrow.hidden=!a[0];heading.innerHTML=a[1];desc.textContent=a[2];chapter.textContent=`0${n+1} / 04 — ${a[3]}`;}const local=(p-boundaries[n])/(boundaries[n+1]-boundaries[n]);const opacity=reduced.matches?1:n===0?clamp((.23-p)/.10):n===1?Math.min(clamp((p-.34)/.045),clamp((.56-p)/.065)):n===2?Math.min(clamp((p-.66)/.045),clamp((.84-p)/.06)):Math.min(clamp((p-.89)/.03),clamp((.98-p)/.035));copy.style.opacity=opacity;copy.style.transform=`translate(-50%, calc(-50% + ${(1-opacity)*15}px))`;copy.style.pointerEvents=opacity<.1?'none':'auto';pin.style.setProperty('--shade-strength',String(.12+opacity*.50));copy.style.visibility=opacity<.015?'hidden':'visible';document.querySelector('.cinema-end').style.opacity=clamp((p-.92)/.08);document.getElementById('cinemaProgress').style.width=`${p*100}%`;document.querySelector('.cinema-bottom').style.opacity=String(1-clamp((p-.94)/.06));document.getElementById('cinemaPct').textContent=String(Math.round(p*100)).padStart(2,'0')+'%';if(active){desired=p*v.duration;seek()}else{const q=clamp(p/.82)*2;frames.forEach((img,i)=>{img.style.opacity=clamp(1-Math.abs(q-i));img.style.transform=`scale(${1+clamp(q-i+0.25,0,1)*.07})`})}}function schedule(){if(!raf)raf=requestAnimationFrame(draw)}addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);v.addEventListener('seeked',seek);open.onclick=()=>{panel.hidden=!panel.hidden;open.setAttribute('aria-expanded',String(!panel.hidden))};function reset(){active=false;pin.classList.remove('video-active');v.pause();if(url)URL.revokeObjectURL(url);url='media/fachada.mp4';v.src=url;v.muted=true;status.textContent='Carregando o vídeo incorporado…';file.value='';v.load();schedule()}document.getElementById('wireReset').onclick=reset;file.onchange=()=>{const f=file.files[0];if(!f)return;active=false;pin.classList.remove('video-active');if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(f);v.src=url;status.textContent='Carregando '+f.name+'…';v.load()};v.addEventListener('loadeddata',()=>{if(!url)return;active=true;if(!reduced.matches)pin.classList.add('video-active');status.textContent=`${v.duration.toFixed(1)} s · vídeo pronto para testar`;panel.hidden=true;open.setAttribute('aria-expanded','false');schedule()});v.addEventListener('error',()=>{if(!url)return;active=false;pin.classList.remove('video-active');status.textContent='Não foi possível reproduzir. Tente um MP4 H.264.'});reduced.addEventListener?.('change',()=>{if(reduced.matches)pin.classList.remove('video-active');else if(active)pin.classList.add('video-active');schedule()});addEventListener('pointerdown',()=>{if(active&&!reduced.matches){v.play().then(()=>{v.pause();seek()}).catch(()=>{})}},{once:true,passive:true});reset();schedule();})();
-</script><script>document.querySelectorAll('[data-hero-category]').forEach(el=>el.addEventListener('click',event=>{event.preventDefault();const target=document.querySelector('.cat-card[data-category="'+el.dataset.heroCategory+'"]');if(target)target.click()}));</script>
+<script id="cinema-video-paused">/* Vídeo e animação cinematográfica pausados temporariamente. */</script><script>document.querySelectorAll('[data-hero-category]').forEach(el=>el.addEventListener('click',event=>{event.preventDefault();const target=document.querySelector('.cat-card[data-category="'+el.dataset.heroCategory+'"]');if(target)target.click()}));</script>
 <script id="category-float-parallax">
 (() => {
   const pin = document.querySelector('.cinema-pin');
