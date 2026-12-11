@@ -1,0 +1,14 @@
+{
+  "name": "mykael-veiculos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site estático Mykael Veículos",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node scripts/preview.mjs src",
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/preview.mjs dist"
+  }
+}
